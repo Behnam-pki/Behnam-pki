@@ -2,7 +2,7 @@
 
 [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/behnam-parhizkari-080974384?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3By3OZicgQTTuRNZKNJFbjew%3D%3D/)
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:behnam.parhizkari@gmail.com)
-[![Github](https://img.shields.io/github/followers/hejazizo?label=Follow&style=social)](https://github.com/Behnam-pki)
+[![Github](https://img.shields.io/github/followers/Behnam-pki?label=Follow&style=social)](https://github.com/Behnam-pki)
 
 - 📫 How to reach me: behnam.parhizkari@gmail.com
 
