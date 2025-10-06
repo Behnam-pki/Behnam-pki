@@ -9,13 +9,9 @@
 ### 🖥 Skills
 
 - Python Programming
-- Git
+
 
 <div>
   <img width="45%" align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Behnam-pki&show_icons=true&locale=en&layout=compact" alt="Behnam-pki" />
   <img width="50%"  src="https://github-readme-streak-stats.herokuapp.com/?user=Behnam-pki&" alt="Behnam-pki" />
 </div>
-
-
----
-:zap: To generate a `README.md` file like this for your profile, checkout [Github Readme Generator](https://Behnam-pki-github-profile-readme-srcstreamlit-app-i6skm7.streamlit.app/).
